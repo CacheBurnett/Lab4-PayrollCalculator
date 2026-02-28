@@ -22,7 +22,7 @@ def calcPayWithOvertime(hours, rate):
 #Will display regular hours, overtime hours(auto 0) and gross pay.
 
 def calcRegularPay(hours, rate):
-    """Calculate and display gross pay for 40 hours or fewer."""
+
     gross_pay = hours * rate
 
     print(f"\nRegular hours: {hours}")
