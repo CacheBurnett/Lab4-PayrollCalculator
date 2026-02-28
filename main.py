@@ -1,8 +1,11 @@
 # Employee Payroll Calculator
 # Calculates gross pay with or without overtime based on hours worked.
 
+#Will calculate gross pay including overtime using 1.5 rate.
+#Will display regular hours, overtime hours, and gross pay with overtime included.
+
 def calcPayWithOvertime(hours, rate):
-    """Calculate and display gross pay including overtime."""
+
     regular_hours = 40
     overtime_hours = hours - regular_hours
     overtime_rate = rate * 1.5
@@ -15,6 +18,8 @@ def calcPayWithOvertime(hours, rate):
     print(f"Overtime hours: {overtime_hours}")
     print(f"Gross pay (including overtime): ${total_pay:.2f}")
 
+#Will calculate gross pay for 40 hours of less.
+#Will display regular hours, overtime hours(auto 0) and gross pay.
 
 def calcRegularPay(hours, rate):
     """Calculate and display gross pay for 40 hours or fewer."""
@@ -24,9 +29,11 @@ def calcRegularPay(hours, rate):
     print("Overtime hours: 0")
     print(f"Gross pay: ${gross_pay:.2f}")
 
+#Will collect input from user
+#Will calculate pay
 
 def main():
-    """Main function to collect input and determine pay calculation."""
+
     hours = float(input("Enter the number of hours worked: "))
     rate = float(input("Enter the hourly pay rate: "))
 
@@ -36,5 +43,5 @@ def main():
         calcRegularPay(hours, rate)
 
 
-# Start the program
+#Will start the program
 main()
